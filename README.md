@@ -34,16 +34,17 @@ open_to: ["Software Engineering Internships", "Applied AI / Full-Stack Roles"]
 ## `~/skills`
 
 ```ini
-[LANGUAGES]    Python · C++ · JavaScript · SQL
-[AI & ML]      ML · DL · Scikit-Learn · XGBoost · GenAI & LLM APIs
-[FULL STACK]   React.js · Node.js · Express.js · FastAPI · REST APIs
-[DATABASES]    MongoDB · PostgreSQL
-[DEV TOOLS]    Git · Postman · VS Code
-[CORE CS]      Data Structures & Algorithms (DSA) · OOP · DBMS
+[LANGUAGES]    C++ · Python · Java · SQL · JavaScript
+[AI & ML]      Scikit-Learn · XGBoost · CNN · GenAI · LLM APIs · LangChain · RAG
+[BACKEND]      FastAPI · REST APIs · JWT
+[FRONTEND]     React.js
+[DATABASES]    PostgreSQL · MongoDB · Firebase · ChromaDB
+[CLOUD/TOOLS]  Docker · GitHub Actions · Git · Postman
+[CORE CS]      DSA · OOP · Operating Systems · DBMS · Computer Networks
 ```
 <!--skill icons-->
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=py,scikitlearn,tensorflow,cpp,js,react,nodejs,express,fastapi,mongodb,postgres,git,postman,vscode&perline=18" height="30" />
+  <img src="https://skillicons.dev/icons?i=cpp,py,java,js,react,fastapi,scikitlearn,postgres,mongodb,firebase,docker,githubactions,git,postman&perline=18" height="30" />
 </p>
 
 <br/>
@@ -51,39 +52,40 @@ open_to: ["Software Engineering Internships", "Applied AI / Full-Stack Roles"]
 ## `~/featured work`
 <!--project 1-->
 <details open>
-<summary><b>01. <a href="https://github.com/shubhimishra1606/FemWell">FemWell</a> — Women’s Health Screening Platform (Ongoing)</b></summary>
+<summary><b>01. <a href="https://github.com/shubhimishra1606/VedaIP">VedaIP</a> — AI-Powered Ayurveda IP Advisor (Ongoing)</b></summary>
 <br>
 
-> `Python` · `Machine Learning` · `FastAPI` · `PostgreSQL` · `JWT Auth`
+> `Generative AI` · `RAG` · `BM25` · `ChromaDB` · `Groq LLM`
 
-- Screening models for PCOS and Anemia with accelerated inference via FastAPI backend.
-- Secure JWT auth and schema for tracking historical records in PostgreSQL.
-- Interactive interface for symptom input and risk visualization.
+- Building a RAG system that answers Ayurveda IP and patent queries from curated Indian legal statutes.
+- Hybrid retrieval (BM25 + ChromaDB vector search) with source-grounded answers.
+- Rule-based formulation classification that routes queries to relevant regulatory guidance.
 
 </details>
 
 <!--project 2-->
 <details>
-<summary><b>02. <a href="https://github.com/shubhimishra1606/KrishiRakshak">KrishiRakshak</a> — Plant Disease Detection System</b></summary>
+<summary><b>02. <a href="https://github.com/shubhimishra1606/Photonyx">Photonyx</a> — Plant Disease Detection System</b> · <a href="https://photonyx.vercel.app/">Live</a></summary>
 <br>
 
-> `Python` · `CNN (Deep Learning)` · `FastAPI` · `Clerk Auth`
+> `CNN (EfficientNet-B0)` · `React.js` · `FastAPI` · `Firebase`
 
-- A CNN image classification pipeline for multi-crop disease detection.
-- An automated recommendation engine for disease-specific crop remedies and fertilizers.
-- Clerk authentication for secure user access control.
+- Fine-tuned EfficientNet-B0 covering 114 classes, with 89% accuracy on a held-out real-world test set.
+- Merged and cleaned 4 datasets (77K images, 6,500+ duplicates removed).
+- Leaf/not-leaf gate model to reject invalid uploads before prediction.
 
 </details>
 
 <!--project 3-->
 <details>
-<summary><b>03. <a href="https://github.com/shubhimishra1606/CodexAI">CodexAI</a> — AI Code Reviewer & Debugger</b></summary>
+<summary><b>03. <a href="https://github.com/shubhimishra1606/FemWell">FemWell</a> — Women’s Health Screening Platform</b> · <a href="https://fem-well.vercel.app">Live</a></summary>
 <br>
 
-> `Generative AI` · `LLM APIs` · `React.js` · `Node.js` · `Tailwind CSS`
+> `React.js` · `FastAPI` · `Scikit-learn` · `PostgreSQL` · `JWT` · `Docker`
 
-- AI code review tool using LLM APIs to automate debugging, code refactoring, and static analysis.
-- Designed an interactive evaluation workbench returning line-by-line debugging insights.
+- SVM models for PCOS screening (symptoms and basic health details) and anemia screening (CBC values).
+- JWT authentication with each user's screening history stored in PostgreSQL.
+- Dockerized backend, deployed with Vercel, Render and Neon.
 
 </details>
 
